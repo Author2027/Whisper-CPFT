@@ -82,4 +82,4 @@ The complete package versions for the four independent environments are recorded
 
 ## **Result**
 
-The CPFT stages use a fixed run seed of 42. The upstream representations are held fixed across the five downstream regression runs, which use seeds 401–405. Each workbook reports the mean and standard deviation of the evaluation metrics over these five seeds.
+The CPFT stages use a fixed random seed of 42. For MMSE regression, downstream training is repeated with five random seeds (401–405) using fixed upstream representations. Results are reported as mean and standard deviation across these runs.
